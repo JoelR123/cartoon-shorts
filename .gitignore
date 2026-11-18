@@ -1,0 +1,11 @@
+# rebuildable / temporary
+node_modules/
+.rtmp/
+out/
+# reference videos from other channels: private study only, never uploaded
+refs/
+# audio stems + mixes are rebuilt by audio_*/build.py
+audio*/stem_*.wav
+audio*/mix.wav
+*.log
+.DS_Store
